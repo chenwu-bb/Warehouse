@@ -1,0 +1,5 @@
+src/
+├── main/java/com/yourname/travelsystem/ # 核心代码
+├── main/resources/ # 配置文件
+└── test/ # 单元测试
+sql/ # 数据库初始化脚本

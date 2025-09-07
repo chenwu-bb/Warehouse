@@ -1,0 +1,20 @@
+# IDEA配置
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Eclipse配置
+.classpath
+.project
+.settings/
+
+# 编译产物
+target/
+out/
+
+# 日志文件
+logs/
+
+# 数据库配置文件（避免泄露密码）
+src/main/resources/db.properties

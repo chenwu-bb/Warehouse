@@ -1,0 +1,10 @@
+src/main/java/com/yourname/travelsystem/
+├── entity/          # 实体类（对应数据库表，如Staff.java、WarehouseGoods.java）
+├── dao/             # 数据访问层（操作数据库，如StaffDao.java、WarehouseDao.java）
+│   └── impl/        # DAO实现类（如StaffDaoImpl.java）
+├── service/         # 业务逻辑层（如StaffService.java、TravelApplyService.java）
+│   └── impl/        # Service实现类
+├── controller/      # 控制层（处理用户输入/输出，如LoginController.java）
+├── util/            # 工具类（如DBUtil.java、PasswordUtil.java）
+├── exception/       # 自定义异常（如StockNotEnoughException.java）
+└── TravelSystem.java # 程序入口（启动类）
